@@ -1,6 +1,6 @@
-- sotogito
-- sukipi
-- everything donut
+sotogito </br>
+sukipi </br>
+everything donut </br>
 
 <!--
 **sotogitokim/sotogitokim** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
